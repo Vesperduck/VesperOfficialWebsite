@@ -1,0 +1,13 @@
+{
+  "id": "0NrT6TgSI0u1cLReMlHV8W",
+  "type": "single",
+  "title": "Crown of Sand",
+  "artist": "Vesper",
+  "releaseDate": "2026-11-27",
+  "url": "https://open.spotify.com/album/0NrT6TgSI0u1cLReMlHV8W",
+  "image": "uploads/latest-release.jpg",
+  "tracks": [
+    { "n": 1, "title": "Crown of Sand", "durationMs": 240000, "url": "https://open.spotify.com/track/1YMYn9cAnOmlAmz6yggMMx" }
+  ],
+  "source": "Spotify, retrieved 2026-12-11"
+}
